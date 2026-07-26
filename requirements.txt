@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+python-dotenv
+pandas
+numpy
+matplotlib
+plotly
+PyPDF2
+pdfplumber
+Pillow
+requests
